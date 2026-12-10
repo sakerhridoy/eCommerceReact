@@ -4,7 +4,7 @@ This document summarizes the deployment architecture, environment configurations
 
 🌐 Live Links
 
-Frontend (Vercel): https://e-commerce-react-omega-ten.vercel.app
+Frontend (Vercel): https://e-commerce-react-omega-ten.vercel.app/
 
 Backend (Render): https://exclucive-backend.onrender.com
 
